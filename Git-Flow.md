@@ -81,3 +81,7 @@ Before merge(resolve conflicts with rebase):
 Merge:
 * Using github button after success PR
 * or `git checkout dev && git merge [your-branch-name]` (restricted)
+
+After merge:
+* Delete branch with github
+* or `git push origin --delete [your-branch-name]`
