@@ -85,3 +85,7 @@ Merge:
 After merge:
 * Delete branch with github
 * or `git push origin --delete [your-branch-name]`
+
+## Make release
+
+@todo
