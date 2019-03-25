@@ -9,7 +9,6 @@ Try to use classic [git-flow](https://danielkummer.github.io/git-flow-cheatsheet
 
 * `dev` - main branch for development; current source code; all PR must go here; need reviews; need run CI;
 * `master` - stable version; must be deployable; need updates every week;
-* `release` - for preparing release; // нафига?
 * `staging` - branch with beta-code (dev-code); for autodeploy on test(beta) server;
 
 ## Development branches
