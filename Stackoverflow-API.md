@@ -7,13 +7,31 @@ Information that can be recognized by username:
 * user_id \
 `/2.2/users?inname=Hans Passant&site=stackoverflow`
 
-Information that can be recognized by  user id and can be used for collecting data:
+Information that can be recognized by user id and can be used for collecting data:
 * **tags** \
 On questions: `users/{ids}/questions` \
 On questions that person answered:  `users/{ids}/answers`, `questions/{ids}`
 * **badges** \
 `users/{ids}`: \
 ` "badge_counts": {"bronze": 8471, "silver": 7990, "gold": 696}` 
+* **reputation** \
+`users/{ids}`: \
+` "reputation": 1096717` 
+* **is employee** - I didn't find what is this flag mean \
+`users/{ids}`: \
+` "is_employee": false` 
+* **location** \
+`users/{ids}`: \
+` "location": Reading, United Kingdom`
+* **profile creation date** \
+`users/{ids}`: \
+` "creation_date": 1485272167`
+* **favourite questions** \
+`users/{ids}/favorites` \
+* **comments** \
+`users/{ids}/comments`
+* **answers** \
+`users/{ids}/answers`
 
 
 
