@@ -10,7 +10,10 @@ Information that can be recognized by username:
 Information that can be recognized by user id and can be used for collecting data:
 * **tags** \
 On questions: `users/{ids}/questions` \
-On questions that person answered:  `users/{ids}/answers`, `questions/{ids}`
+On questions that person answered:  `users/{ids}/answers`, `questions/{ids}` \
+Get the top tags (by score) a single user has posted answers in: `users/{id}/top-answer-tags` \
+Get the top tags (by score) a single user has asked questions in: `users/{id}/top-question-tags` \
+Get the top tags (by score) a single user has posted in: `users/{id}/top-tags`
 * **badges** \
 `users/{ids}`: \
 ` "badge_counts": {"bronze": 8471, "silver": 7990, "gold": 696}` 
@@ -44,6 +47,9 @@ Response example: \
       `"title": "Commentator",`
       `"api_site_parameter": "stackoverflow"`
     `}`
+* **timeline** \
+Get a subset of the actions of that have been taken by the users identified by a set of ids:
+`users/{ids}/timeline`
 
 
 
