@@ -32,6 +32,18 @@ On questions that person answered:  `users/{ids}/answers`, `questions/{ids}`
 `users/{ids}/comments`
 * **answers** \
 `users/{ids}/answers`
+* **user network activity** \
+`users/{id}/network-activity` \
+Example: \
+`    {`
+      `"creation_date": 1306509874,`
+      `"activity_type": "badge_earned",`
+      `"account_id": 22656,`
+      `"link": "https://stackoverflow.com/help/badges/31/commentator",`
+      `"description": "Leave 10 comments",`
+      `"title": "Commentator",`
+      `"api_site_parameter": "stackoverflow"`
+    `}`
 
 
 
