@@ -34,7 +34,7 @@ On questions that person answered:  `users/{ids}/answers`, `questions/{ids}`
 `users/{ids}/answers`
 * **user network activity** \
 `users/{id}/network-activity` \
-Example: \
+Response example: \
 `    {`
       `"creation_date": 1306509874,`
       `"activity_type": "badge_earned",`
