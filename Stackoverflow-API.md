@@ -9,8 +9,7 @@ Information that can be recognized by username:
 
 Information that can be recognized by user id and can be used for collecting data:
 * **tags** \
-On questions: `users/{ids}/questions` \
-On questions that person answered:  `users/{ids}/answers`, `questions/{ids}` \
+Get the tags that the users (identified by a set of ids) have been active in: `users/{ids}/tags` \
 Get the top tags (by score) a single user has posted answers in: `users/{id}/top-answer-tags` \
 Get the top tags (by score) a single user has asked questions in: `users/{id}/top-question-tags` \
 Get the top tags (by score) a single user has posted in: `users/{id}/top-tags`
